@@ -6,7 +6,7 @@
 
 [[Лабы|Labs]]
 
-[[Результаты|Result]]
+[[Результаты|https://docs.google.com/spreadsheets/d/1T5zA-NrqNgbmXAYZDLuHIjegmsu3CSZmUdxCcfRYWE0/edit?usp=sharing]]
 
 
 
