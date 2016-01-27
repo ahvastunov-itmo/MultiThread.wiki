@@ -13,3 +13,4 @@
 1. Параллельные методы сортировки
 1. Параллельные алгоритмы на графах. 
 
+[Задачи](https://docs.google.com/document/d/1-CLA2EONE0Ihokttedm6IX6KPcCvvp_nX5xUfJBCbGw/edit?usp=sharing)
